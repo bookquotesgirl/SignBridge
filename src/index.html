@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SignBridge - Login</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="login-wrap">
+    <div class="card">
+      <h1>SignBridge</h1>
+      <p class="sub">Book Ethiopian Sign Language interpreters</p>
+      <form id="login-form">
+        <label for="username">Username</label>
+        <input id="username" type="text" autocomplete="username" required>
+        <label for="password">Password</label>
+        <input id="password" type="password" autocomplete="current-password" required>
+        <div style="margin-top:16px"><button type="submit">Log in</button></div>
+        <div id="msg" class="msg" role="alert"></div>
+      </form>
+      <p class="sub" style="margin-top:16px">Demo account: <b>demo</b> / <b>demo123</b></p>
+    </div>
+    <div class="version">SignBridge prototype v1.0</div>
+  </div>
+  <script src="js/auth.js"></script>
+</body>
+</html>

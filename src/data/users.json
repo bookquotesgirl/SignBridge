@@ -1,0 +1,7 @@
+{
+  "_note": "Demo accounts for the SCM course prototype only. Not real credentials.",
+  "users": [
+    { "username": "demo", "password": "demo123", "name": "Demo User", "role": "Individual" },
+    { "username": "clinic", "password": "clinic123", "name": "Sample Clinic", "role": "Institution" }
+  ]
+}

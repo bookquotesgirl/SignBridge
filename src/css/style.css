@@ -1,0 +1,33 @@
+:root{--navy:#17365d;--blue:#2a6fb0;--light:#f3f6fa;--line:#d5dce6;--text:#1c2733;--ok:#1e7a46;--err:#b3261e}
+*{box-sizing:border-box}
+body{margin:0;font-family:Segoe UI,Arial,sans-serif;color:var(--text);background:var(--light);line-height:1.5}
+header.top{background:var(--navy);color:#fff;padding:14px 24px;display:flex;justify-content:space-between;align-items:center}
+header.top h1{margin:0;font-size:1.2rem}
+header.top .who{font-size:.9rem;opacity:.9}
+main{max-width:980px;margin:24px auto;padding:0 16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:20px;margin-bottom:16px}
+.login-wrap{max-width:380px;margin:80px auto;padding:0 16px}
+.login-wrap h1{color:var(--navy);margin:0 0 4px}
+.sub{color:#5b6877;margin:0 0 16px;font-size:.95rem}
+label{display:block;font-weight:600;margin:12px 0 4px;font-size:.9rem}
+input,select,textarea{width:100%;padding:9px 10px;border:1px solid #b9c3d0;border-radius:6px;font:inherit}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--blue);border-color:var(--blue)}
+button{background:var(--blue);color:#fff;border:0;border-radius:6px;padding:9px 16px;font:inherit;font-weight:600;cursor:pointer}
+button:hover{background:var(--navy)}
+button.secondary{background:#fff;color:var(--navy);border:1px solid var(--navy)}
+.msg{margin-top:12px;padding:9px 12px;border-radius:6px;font-size:.92rem;display:none}
+.msg.err{display:block;background:#fdecea;color:var(--err)}
+.msg.ok{display:block;background:#e6f4ec;color:var(--ok)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.interp h3{margin:0 0 2px;color:var(--navy)}
+.interp .meta{font-size:.88rem;color:#5b6877}
+.tag{display:inline-block;background:#e4edf8;color:var(--navy);border-radius:12px;padding:1px 10px;font-size:.8rem;margin:6px 4px 0 0}
+.interp button{margin-top:12px}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line)}
+th{background:var(--light);color:var(--navy)}
+h2{color:var(--navy);margin:0 0 12px;font-size:1.1rem}
+.hidden{display:none}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.version{font-size:.78rem;color:#7a8696;text-align:center;margin:24px 0}
+@media(max-width:600px){.row{grid-template-columns:1fr}}
