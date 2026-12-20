@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SignBridge - Interpreters</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>SignBridge</h1>
+    <div class="who" id="who"></div>
+  </header>
+  <main>
+    <section>
+      <h2>Available interpreters</h2>
+      <div id="interpreter-list" class="grid"></div>
+    </section>
+
+    <section id="booking-card" class="card hidden" style="margin-top:20px">
+      <h2 id="booking-title">Request a booking</h2>
+      <form id="booking-form">
+        <div class="row">
+          <div><label for="date">Date</label><input id="date" type="date" required></div>
+          <div><label for="time">Time</label><input id="time" type="time" required></div>
+        </div>
+        <label for="purpose">Purpose</label>
+        <select id="purpose">
+          <option>Medical</option><option>Education</option><option>Legal</option><option>General</option>
+        </select>
+        <label for="note">Note (optional)</label>
+        <textarea id="note" rows="2"></textarea>
+        <div style="margin-top:14px"><button type="submit">Send request</button></div>
+        <div id="booking-msg" class="msg" role="alert"></div>
+      </form>
+    </section>
+
+    <section class="card" style="margin-top:20px">
+      <h2>My bookings</h2>
+      <p id="no-bookings" class="sub">No bookings yet.</p>
+      <table>
+        <thead><tr><th>Interpreter</th><th>Date</th><th>Time</th><th>Purpose</th><th>Status</th></tr></thead>
+        <tbody id="bookings-body"></tbody>
+      </table>
+    </section>
+    <div class="version">SignBridge prototype v1.0</div>
+  </main>
+  <script src="js/auth.js"></script>
+  <script src="js/services.js"></script>
+</body>
+</html>

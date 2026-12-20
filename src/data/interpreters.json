@@ -1,0 +1,11 @@
+{
+  "_note": "Sample data for the SCM course prototype. Names are fictional.",
+  "interpreters": [
+    { "id": 1, "name": "Selam Bekele", "city": "Addis Ababa", "specialties": ["Medical", "General"], "languages": ["ESL", "Amharic"], "available": "Mon - Fri, 8:00 - 17:00", "rating": 4.8 },
+    { "id": 2, "name": "Dawit Tadesse", "city": "Addis Ababa", "specialties": ["Education"], "languages": ["ESL", "Amharic", "English"], "available": "Mon - Sat, 9:00 - 15:00", "rating": 4.6 },
+    { "id": 3, "name": "Meron Haile", "city": "Adama", "specialties": ["Legal", "General"], "languages": ["ESL", "Amharic"], "available": "Tue - Sat, 10:00 - 18:00", "rating": 4.7 },
+    { "id": 4, "name": "Yonas Girma", "city": "Bahir Dar", "specialties": ["Medical"], "languages": ["ESL", "Amharic"], "available": "Mon - Fri, 8:00 - 14:00", "rating": 4.5 },
+    { "id": 5, "name": "Hanna Alemu", "city": "Addis Ababa", "specialties": ["Education", "General"], "languages": ["ESL", "Amharic", "English"], "available": "Mon - Fri, 13:00 - 19:00", "rating": 4.9 },
+    { "id": 6, "name": "Tesfaye Mulu", "city": "Hawassa", "specialties": ["General"], "languages": ["ESL", "Amharic"], "available": "Wed - Sun, 9:00 - 17:00", "rating": 4.4 }
+  ]
+}
