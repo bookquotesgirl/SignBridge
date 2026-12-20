@@ -1,10 +1,10 @@
 CI ID,CI Name,Description,Category,Owner,Version,Status,Location,Dependencies
-SB-REQ-001,SignBridge Concept Note,"Signed project concept note: problem, objectives, scope and expected outcomes.",Requirements,Haregeweyn,1.0,Approved,docs/concept-note/SignBridge_Concept_Note.docx,—
+SB-REQ-001,SignBridge Concept Note,"Signed project concept note: problem, objectives, scope and expected outcomes.",Requirements,Haregeweyn,1.0,Baselined,docs/concept-note/SignBridge_Concept_Note.docx,—
 SB-SCM-001,Software Configuration Management Plan (SCMP),"Plan defining SCM roles, CI identification, naming, baselines, change control and audits.",SCM Records,Hiwot,—,Retired,Not submitted; plan not part of the project deliverables,SB-REQ-001
-SB-SCM-002,CI Register,"Inventory of all controlled configuration items with owner, version, status and location.",SCM Records,Hermela A. and Hermi.M,1.0,Approved,docs/configuration/ci-inventory.xlsx; configuration/ci-inventory.csv,SB-SCM-003
-SB-SCM-003,Naming and Version Control Conventions,"CI identifier, file naming and version numbering rules.",SCM Records,Hewan and Hermela A.,1.0,Approved,configuration/naming-conventions.md; docs/configuration/Naming_Conventions.docx,—
-SB-DOC-001,Project README,"Repository overview, purpose, structure and team information.",Documentation,Haregeweyn,1.0,Approved,README.md,—
-SB-SCM-004,Baseline Record (SB-BL-001),"Record of the initial configuration baseline, approvals and change history.",SCM Records,Hermela M,1.0,Approved,configuration/baseline-record.md,SB-SCM-002
+SB-SCM-002,CI Register,"Inventory of all controlled configuration items with owner, version, status and location.",SCM Records,Hermela A. and Hermi.M,1.0,Baselined,docs/configuration/ci-inventory.xlsx; configuration/ci-inventory.csv,SB-SCM-003
+SB-SCM-003,Naming and Version Control Conventions,"CI identifier, file naming and version numbering rules.",SCM Records,Hewan and Hermela A.,1.0,Baselined,configuration/naming-conventions.md; docs/configuration/Naming_Conventions.docx,—
+SB-DOC-001,Project README,"Repository overview, purpose, structure and team information.",Documentation,Haregeweyn,1.0,Baselined,README.md,—
+SB-SCM-004,Baseline Record (SB-BL-001),"Record of the initial configuration baseline, approvals and change history.",SCM Records,Hermela M,1.0,Baselined,configuration/baseline-record.md,SB-SCM-002
 SB-REQ-002,System Requirements,Functional and non-functional requirements for SignBridge.,Requirements,Hiwot,—,Planned (not yet created),docs/requirements/,SB-REQ-001
 SB-DES-001,UI/UX Design and Mockups,Wireframes and interface designs for all user roles.,Design,Hermela.A and Hermela.M,—,Planned (not yet created),docs/design/,SB-REQ-002
 SB-SRC-001,User Authentication Module,"Registration, login and role-based access for users, interpreters, institutions and administrators.",Source Code,Hewan and Hermela A.,—,Planned (not yet created),src/,SB-REQ-002; SB-DB-001
@@ -14,7 +14,7 @@ SB-AI-001,AI-Assisted Sign Recognition Module,"MediaPipe hand-tracking and class
 SB-DB-001,Database Configuration,"Database schema, scripts and configuration.",Database,Hewan and Hermela A,—,Planned (not yet created),src/data/,SB-REQ-002
 SB-TST-001,Test Cases and Test Files,"Test plan, test cases and test results.",Testing,Haregeweyn,—,Planned (not yet created),tests/,SB-REQ-002
 SB-SCM-005,Release Notes,Release records describing each released version.,SCM Records,Hiwot,—,Planned (not yet created),releases/,SB-SCM-004
-SB-SCM-006,SCM Tool Identification,"Selection and description of Git, GitHub and Trello and how they support SCM activities.",SCM Records,Hermela Asmamaw,1.0,Approved,docs/scmp/SignBridge_SCM_Tool_Identification.docx,—
-SB-SCM-007,Change Request Form,Template for submitting change requests (SB-CR-NNN).,SCM Records,Hiwot,1.0,Approved,docs/change-control/SignBridge_ChangeRequestForm_1.0_20261219.docx,—
-SB-SCM-008,Change Log,"Record of all change requests, decisions and outcomes.",SCM Records,Hiwot,1.0,Approved,docs/change-control/SignBridge_ChangeLog_1.0_20261219.xlsx,SB-SCM-007
+SB-SCM-006,SCM Tool Identification,"Selection and description of Git, GitHub and Trello and how they support SCM activities.",SCM Records,Hermela Asmamaw,1.0,Baselined,docs/scmp/SignBridge_SCM_Tool_Identification.docx,—
+SB-SCM-007,Change Request Form,Template for submitting change requests (SB-CR-NNN).,SCM Records,Hiwot,1.0,Baselined,docs/change-control/SignBridge_ChangeRequestForm_1.0_20261219.docx,—
+SB-SCM-008,Change Log,"Record of all change requests, decisions and outcomes.",SCM Records,Hiwot,1.0,Baselined,docs/change-control/SignBridge_ChangeLog_1.0_20261219.xlsx,SB-SCM-007
 SB-SCM-009,Audit Report (PCA and FCA),Physical and functional configuration audit findings and corrective actions.,SCM Records,Hermela Mulugeta,—,Planned (not yet created),docs/reports/,SB-SCM-002; SB-SCM-008

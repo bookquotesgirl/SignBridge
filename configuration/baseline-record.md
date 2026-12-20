@@ -27,17 +27,16 @@ Items not yet created (requirements, design, prototype, tests, release notes, au
 
 | Name | Student ID | Decision | Date |
 |---|---|---|---|
-| Haregeweyn Tewabe | 0636/15 | Approved | [date] |
-| Hermela Ashagre | 0679/15 | Approved | [date] |
-| Hermela Asmamaw | 0682/15 | Approved | [date] |
-| Hermela Mulugeta | 0680/15 | Approved | [date] |
-| Hiwot Abere | 0700/15 | Approved | [date] |
-| Hewan Solomon | 0686/15 | Approved | [date] |
+| Haregeweyn Tewabe | 0636/15 | Approved | 19/12/2026 |
+| Hermela Ashagre | 0679/15 | Approved | 20/12/2026 |
+| Hermela Asmamaw | 0682/15 | Approved | 20/12/2026 |
+| Hermela Mulugeta | 0680/15 | Approved | 20/12/2026 |
+| Hiwot Abere | 0700/15 | Approved | 17/12/2026 |
+| Hewan Solomon | 0686/15 | Approved | 20/12/2026 |
 
-Approval evidence: pull request #[number] (approvals by all members).
 
 ## 3. Change history
 
 | Version | Date | Description | Approval |
 |---|---|---|---|
-| 1.0 | [date] | Baseline BL1 established | PR #[number] |
+| 1.0 | 20 Dec 2026 | Baseline BL1 established | PR #6 |
