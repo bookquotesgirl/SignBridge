@@ -1,38 +1,42 @@
-# SignBridge Configuration Baseline Record
+# SignBridge Baseline Record: BL1
 
-## 1. Purpose
+- **Project:** SignBridge: Ethiopian Sign Language Interpreter Booking and Learning Platform
+- **Baseline ID / Git tag:** SB-BL-001 / BL1
+- **Baseline date:** [DD Month 2026, the date the PR is merged]
+- **Repository:** https://github.com/bookquotesgirl/SignBridge
+- **Commit / PR reference:** [commit hash of the merge commit]  /  PR #[number]
+- **Prepared by:** GitHub and Baseline Lead
+- **Scope:** Repository setup, initial documents and the CI Register
 
-This document records the configuration baseline established for the SignBridge project.
+## 1. Items in this baseline
 
-## 2. Project Information
+| CI ID | Item | Version | Location |
+|---|---|---|---|
+| SB-REQ-001 | SignBridge Concept Note | 1.0 | `docs/concept-note/SignBridge_Concept_Note.docx` |
+| SB-SCM-002 | CI Register | 1.0 | `docs/configuration/ci-inventory.xlsx; configuration/ci-inventory.csv` |
+| SB-SCM-003 | Naming and Version Control Conventions | 1.0 | `configuration/naming-conventions.md; docs/configuration/Naming_Conventions.docx` |
+| SB-SCM-004 | Baseline Record (this document) | 1.0 | `configuration/baseline-record.md` |
+| SB-SCM-006 | SCM Tool Identification | 1.0 | `docs/scmp/SignBridge_SCM_Tool_Identification.docx` |
+| SB-SCM-007 | Change Request Form | 1.0 | `docs/change-control/SignBridge_ChangeRequestForm_1.0_20261219.docx` |
+| SB-SCM-008 | Change Log | 1.0 | `docs/change-control/SignBridge_ChangeLog_1.0_20261219.xlsx` |
+| SB-DOC-001 | Project README | 1.0 | `README.md` |
 
-- Project: SignBridge
-- Institution: Addis Ababa Science and Technology University (AASTU)
-- Repository: SignBridge
-- Baseline identifier: SB-BL-001
-- Baseline status: Pending team review and approval
+Items not yet created (requirements, design, prototype, tests, release notes, audit report) are recorded as Planned in the CI Register and are not part of BL1.
 
-## 3. Initial Repository Contents
+## 2. Approval
 
-| Configuration Item | Location | Status |
-|---|---|---|
-| Project README | `README.md` | Initial repository document |
-| Signed concept note | `docs/concept-note/SignBridge_Concept_Note (1).docx` | Existing project document |
-| CI inventory | `configuration/ci-inventory.csv` | Pending completion |
-| Naming conventions | `configuration/naming-conventions.md` | Proposed |
-| Baseline record | `configuration/baseline-record.md` | Draft |
+| Name | Student ID | Decision | Date |
+|---|---|---|---|
+| Haregeweyn Tewabe | 0636/15 | Approved | 19/12/2026 |
+| Hermela Ashagre | 0679/15 | Approved | 20/12/2026 |
+| Hermela Asmamaw | 0682/15 | Approved | 20/12/2026 |
+| Hermela Mulugeta | 0680/15 | Approved | 20/12/2026 |
+| Hiwot Abere | 0700/15 | Approved | 17/12/2026 |
+| Hewan Solomon | 0686/15 | Approved | 20/12/2026 |
 
-## 4. Baseline Approval
 
-The initial baseline will be formally established after the project team reviews and approves the included configuration items.
-
-- Prepared by: GitHub and Baseline Lead
-- Reviewed by: Project team
-- Approval date: Pending
-- Approved by: Pending
-
-## 5. Baseline Change History
+## 3. Change history
 
 | Version | Date | Description | Approval |
 |---|---|---|---|
-| 0.1 | Pending | Initial baseline record prepared | Pending |
+| 1.0 | 20 Dec 2026 | Baseline BL1 established | PR #6 |
