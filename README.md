@@ -19,7 +19,7 @@ It supports configuration identification, version control, change tracking, base
 | Directory | Purpose |
 |---|---|
 | `docs/concept-note/` | Approved project concept note |
-| `docs/scmp/` | Software Configuration Management Plan |
+| `docs/scmp/` | Software Configuration Management tool identification and mapping |
 | `docs/requirements/` | Requirements documentation |
 | `docs/design/` | System design documentation |
 | `configuration/` | Configuration item inventory, naming conventions and baseline records |
