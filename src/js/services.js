@@ -1,4 +1,4 @@
-/* SignBridge prototype - services list and booking (SB-SRC-002, SB-SRC-003, SB-DB-001) */
+/* SignBridge prototype - services list and booking (SB-SRC-002, SB-DB-001), v1.1: filter added (SB-CR-002) */
 const BOOKINGS_KEY = "signbridge_bookings";
 let interpreters = [];
 let selected = null;
@@ -17,7 +17,13 @@ function esc(s) {
 
 function renderList() {
   const box = document.getElementById("interpreter-list");
-  box.innerHTML = interpreters.map(i => `
+  const wanted = document.getElementById("filter").value;
+  const shown = wanted ? interpreters.filter(i => i.specialties.includes(wanted)) : interpreters;
+  if (shown.length === 0) {
+    box.innerHTML = '<p class="sub">No interpreters match this specialty.</p>';
+    return;
+  }
+  box.innerHTML = shown.map(i => `
     <div class="card interp">
       <h3>${esc(i.name)}</h3>
       <div class="meta">${esc(i.city)} &middot; Rating ${i.rating}</div>
@@ -75,6 +81,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   const user = requireLogin();
   if (!user) return;
   document.getElementById("who").textContent = user.name + " (" + user.role + ")";
+  document.getElementById("filter").addEventListener("change", renderList);
   document.getElementById("logout-btn").addEventListener("click", logout);
   document.getElementById("booking-form").addEventListener("submit", submitBooking);
   try {
