@@ -1,7 +1,7 @@
 # SignBridge Release Notes: v1.0
 
 - **Release:** v1.0 (Git tag `v1.0`)
-- **Date:** [DD Month 2026]
+- **Date:** 27 December 2026
 - **Type:** Initial working prototype
 - **Repository:** https://github.com/bookquotesgirl/SignBridge
 
@@ -12,7 +12,7 @@
 | SB-SRC-001 | Login (index.html, js/auth.js, css/style.css) | 1.0 | `src/` |
 | SB-SRC-002 | Interpreter list and booking (services.html, js/services.js) | 1.0 | `src/` |
 | SB-DB-001 | Sample data (users.json, interpreters.json) | 1.0 | `src/data/` |
-| SB-TST-001 | Test cases (results for v1.0) | 1.0 | `tests/` |
+| SB-TST-001 | Test cases (results for v1.0) | 1.0 | `tests/SignBridge_TestCases_1.0_20261227.xlsx` |
 | SB-SCM-005 | Release notes (this file) | 1.0 | `releases/` |
 
 Baseline BL1 documents remain unchanged (see `configuration/baseline-record.md`).
