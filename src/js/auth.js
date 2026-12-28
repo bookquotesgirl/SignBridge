@@ -1,4 +1,4 @@
-/* SignBridge prototype - authentication (SB-SRC-001) */
+/* SignBridge prototype - authentication (SB-SRC-001), v1.1: logout added (SB-CR-001) */
 const SESSION_KEY = "signbridge_user";
 
 async function loadUsers() {
@@ -10,6 +10,11 @@ async function loadUsers() {
 function getSession() {
   try { return JSON.parse(sessionStorage.getItem(SESSION_KEY)); }
   catch (e) { return null; }
+}
+
+function logout() {
+  sessionStorage.removeItem(SESSION_KEY);
+  window.location.href = "index.html";
 }
 
 function requireLogin() {
