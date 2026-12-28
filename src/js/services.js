@@ -75,6 +75,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   const user = requireLogin();
   if (!user) return;
   document.getElementById("who").textContent = user.name + " (" + user.role + ")";
+  document.getElementById("logout-btn").addEventListener("click", logout);
   document.getElementById("booking-form").addEventListener("submit", submitBooking);
   try {
     const res = await fetch("data/interpreters.json");
