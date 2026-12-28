@@ -4,7 +4,7 @@
 - **Baseline ID / Git tag:** SB-BL-002 / BL2
 - **Baseline date:** 2026-12-28
 - **Repository:** https://github.com/bookquotesgirl/SignBridge
-- **Commit / PR reference:** tag BL2  /  PR #[PR_BL2]
+- **Commit / PR reference:** tag BL2  /  PR #18
 - **Previous baseline:** SB-BL-001 / BL1
 - **Prepared by:** Hiwot Abere, GitHub and Baseline Lead
 - **Scope:** Working prototype with change requests SB-CR-001 to SB-CR-003 implemented (release v1.1)
@@ -45,4 +45,4 @@ Unchanged from BL1 at version 1.0: SB-REQ-001, SB-SCM-003, SB-DOC-001.
 
 | Version | Date | Description | Approval |
 |---|---|---|---|
-| 1.0 | 2026-12-28 | Baseline BL2 established | PR #[PR_BL2] |
+| 1.0 | 2026-12-28 | Baseline BL2 established | PR #18 |
